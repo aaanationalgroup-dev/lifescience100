@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Science Regents Review: 100 Questions (Answered)</title>
+    <style>
+        /* Basic Mobile-First CSS */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 10px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a73e8;
+            margin-bottom: 20px;
+            font-size: 1.5em; /* Optimized for mobile */
+        }
+
+        /* Container for the control panel (dropdown and button) */
+        .audio-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .audio-controls label,
+        .audio-controls select,
+        .audio-controls button {
+            margin: 0 5px;
+            padding: 8px;
+            font-size: 0.9em;
+        }
+
+        .audio-controls select {
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .audio-controls button {
+            background-color: #34a853;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .audio-controls button:hover {
+            background-color: #2e8b46;
+        }
+
+        /* Styling for the questions list */
+        .question-section {
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .section-heading {
+            color: #e37400;
+            border-bottom: 2px solid #e37400;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .question-item {
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+            line-height: 1.5;
+        }
+
+        .question-text {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .options label {
+            display: block;
+            margin-left: 10px;
+            padding: 3px 0;
+        }
+        
+        /* Highlight the correct answer */
+        .options label.correct {
+            font-weight: bold;
+            color: #007f3e; /* Darker color for emphasis */
+        }
+
+        /* For chemical formulas */
+        .chem-formula {
+            font-family: monospace;
+            font-size: 1.05em;
+            vertical-align: middle;
+        }
+
+        /* Media query for larger screens */
+        @media (min-width: 600px) {
+            body {
+                padding: 20px 5%;
+            }
+            .question-section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Life Science Regents Review: Characteristics of Living Things</h1>
+
+    <div class="audio-controls">
+        <label for="voiceSelect">Voice Selection:</label>
+        <select id="voiceSelect"></select>
+        <button id="playButton">Play All Questions</button>
+    </div>
+
+    <div id="questionsContainer">
+        <div class="question-section">
+            <h2 class="section-heading">🧪 Chemistry (Questions 1-30)</h2>
+            <div class="question-list">
+                <div class="question-item" data-question-id="1">
+                    <span class="question-text">1. Which set of elements is most common in living organisms, in order of abundance?</span>
+                    <div class="options">
+                        <label>a) Oxygen, Carbon, Hydrogen, Sulfur</label>
+                        <label class="correct">b) Carbon, Hydrogen, Oxygen, Nitrogen</label>
+                        <label>c) Nitrogen, Oxygen, Carbon, Phosphorus</label>
+                        <label>d) Hydrogen, Oxygen, Nitrogen, Calcium</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="2">
+                    <span class="question-text">2. What is a defining characteristic of an organic compound?</span>
+                    <div class="options">
+                        <label>a) Contains Oxygen and Nitrogen</label>
+                        <label>b) Must be produced by a living organism</label>
+                        <label class="correct">c) Contains both Carbon and Hydrogen</label>
+                        <label>d) Is smaller than inorganic molecules</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="3">
+                    <span class="question-text">3. Which of the following molecules is generally inorganic?</span>
+                    <div class="options">
+                        <label>a) <span class="chem-formula">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></span> (Glucose)</label>
+                        <label class="correct">b) <span class="chem-formula">H<sub>2</sub>O</span> (Water)</label>
+                        <label>c) <span class="chem-formula">CH<sub>4</sub></span> (Methane)</label>
+                        <label>d) <span class="chem-formula">C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></span> (Sucrose)</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="4">
+                    <span class="question-text">4. Carbohydrates are composed of which building blocks?</span>
+                    <div class="options">
+                        <label>a) Amino acids</label>
+                        <label>b) Fatty acids</label>
+                        <label class="correct">c) Simple sugars</label>
+                        <label>d) Nucleotides</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="5">
+                    <span class="question-text">5. What is the primary function of carbohydrates in living organisms?</span>
+                    <div class="options">
+                        <label>a) Storing genetic information</label>
+                        <label class="correct">b) Supplying immediate energy</label>
+                        <label>c) Fighting infection</label>
+                        <label>d) Forming the cell membrane structure</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="6">
+                    <span class="question-text">6. Which process breaks down starches and complex sugars into simple sugars?
+                        </span>
+                    <div class="options">
+                        <label>a) Synthesis</label>
+                        <label>b) Respiration</label>
+                        <label class="correct">c) Enzyme action</label>
+                        <label>d) Active transport</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="7">
+                    <span class="question-text">7. Which organic molecule is primarily used for long-term energy storage and insulation?</span>
+                    <div class="options">
+                        <label>a) Carbohydrates</label>
+                        <label>b) Proteins</label>
+                        <label class="correct">c) Lipids</label>
+                        <label>d) Nucleic acids</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="8">
+                    <span class="question-text">8. Fats, oils, and waxes are examples of which type of organic molecule?</span>
+                    <div class="options">
+                        <label>a) Carbohydrates</label>
+                        <label class="correct">b) Lipids</label>
+                        <label>c) Proteins</label>
+                        <label>d) Hormones</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="9">
+                    <span class="question-text">9. The building blocks of proteins are called:</span>
+                    <div class="options">
+                        <label>a) Simple sugars</label>
+                        <label>b) Fatty acids</label>
+                        <label class="correct">c) Amino acids</label>
+                        <label>d) Glycerol molecules</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="10">
+                    <span class="question-text">10. The SHAPE of a protein is critical because it determines:</span>
+                    <div class="options">
+                        <label>a) The protein's energy storage capacity.</label>
+                        <label class="correct">b) How the protein fits together with other molecules to function.</label>
+                        <label>c) Its ability to diffuse across the cell membrane.</label>
+                        <label>d) The temperature at which it will break down.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="11">
+                    <span class="question-text">11. Which of the following is NOT listed as a specific job of proteins in the provided text?</span>
+                    <div class="options">
+                        <label>a) Antibodies</label>
+                        <label>b) Receptor molecules</label>
+                        <label>c) Enzymes</label>
+                        <label class="correct">d) Genetic material storage</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="12">
+                    <span class="question-text">12. Chemical messengers, such as insulin and estrogen, that are secreted by glands are examples of which type of protein (or protein derivative)?</span>
+                    <div class="options">
+                        <label>a) Antibodies</label>
+                        <label class="correct">b) Hormones</label>
+                        <label>c) Antigens</label>
+                        <label>d) Transport proteins</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="13">
+                    <span class="question-text">13. What is the role of an antibody protein?</span>
+                    <div class="options">
+                        <label>a) To carry oxygen in the blood</label>
+                        <label>b) To receive chemical messages</label>
+                        <label class="correct">c) To fight infection</label>
+                        <label>d) To speed up chemical reactions</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="14">
+                    <span class="question-text">14. Enzymes are best described as:</span>
+                    <div class="options">
+                        <label>a) Carbohydrates that store energy.</label>
+                        <label class="correct">b) Catalysts made from protein.</label>
+                        <label>c) Lipids that form cell membranes.</label>
+                        <label>d) Hormones that regulate growth.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="15">
+                    <span class="question-text">15. What is the function of a catalyst in a chemical reaction?</span>
+                    <div class="options">
+                        <label>a) To change the product of the reaction.</label>
+                        <label>b) To increase the amount of energy needed.</label>
+                        <label class="correct">c) To affect the rate (speed) of the reaction.</label>
+                        <label>d) To change the shape of the reactants.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="16">
+                    <span class="question-text">16. The Lock and Key Model describes how:</span>
+                    <div class="options">
+                        <label>a) Carbon, Hydrogen, Oxygen, and Nitrogen combine.</label>
+                        <label class="correct">b) One type of enzyme fits one and only one type of molecule.</label>
+                        <label>c) Water diffuses across a cell membrane.</label>
+                        <label>d) The cell membrane regulates transport.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="17">
+                    <span class="question-text">17. If the shape of an enzyme is changed, what is the most likely result?</span>
+                    <div class="options">
+                        <label>a) It will work faster.</label>
+                        <label>b) It will break down into amino acids.</label>
+                        <label class="correct">c) It will no longer work properly.</label>
+                        <label>d) It will begin to break down lipids instead of starches.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="18">
+                    <span class="question-text">18. Why are high fevers considered dangerous to the body?</span>
+                    <div class="options">
+                        <label>a) They cause the cell membrane to lose selective permeability.</label>
+                        <label class="correct">b) They cause proteins and enzymes to lose their shape and stop working.</label>
+                        <label>c) They increase the pH level of the body too much.</label>
+                        <label>d) They increase the rate of diffusion to dangerous levels.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="19">
+                    <span class="question-text">19. A solution with a pH of 3 is classified as:</span>
+                    <div class="options">
+                        <label>a) A base</label>
+                        <label>b) Neutral</label>
+                        <label class="correct">c) An acid</label>
+                        <label>d) A buffer</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="20">
+                    <span class="question-text">20. A solution with a pH of 12 is classified as:</span>
+                    <div class="options">
+                        <label class="correct">a) A base</label>
+                        <label>b) Neutral</label>
+                        <label>c) An acid</label>
+                        <label>d) Pure water</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="21">
+                    <span class="question-text">21. What pH value indicates a neutral solution?</span>
+                    <div class="options">
+                        <label>a) 0</label>
+                        <label class="correct">b) 7</label>
+                        <label>c) 8</label>
+                        <label>d) 14</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="22">
+                    <span class="question-text">22. Receptor molecules on the cell membrane are made of:</span>
+                    <div class="options">
+                        <label>a) Carbohydrates</label>
+                        <label>b) Lipids</label>
+                        <label class="correct">c) Proteins</label>
+                        <label>d) Nucleic acids</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="23">
+                    <span class="question-text">23. Receptor molecules are primarily used to:</span>
+                    <div class="options">
+                        <label>a) Synthesize proteins.</label>
+                        <label>b) Pump molecules out of the cell.</label>
+                        <label class="correct">c) Receive chemical messages (like hormones).</label>
+                        <label>d) Provide structural support to the cell wall.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="24">
+                    <span class="question-text">24. A starch molecule (A) is broken down by an enzyme (B) into simple sugars (C, D). This process is an example of:</span>
+                    <div class="options">
+                        <label>a) Synthesis</label>
+                        <label class="correct">b) The Lock and Key model</label>
+                        <label>c) Active transport</label>
+                        <label>d) pH regulation</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="25">
+                    <span class="question-text">25. As far as the body is concerned, which group of organic molecules is considered by far the most important because they build and run the organism?</span>
+                    <div class="options">
+                        <label>a) Carbohydrates</label>
+                        <label>b) Lipids</label>
+                        <label class="correct">c) Proteins</label>
+                        <label>d) Inorganic molecules</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="26">
+                    <span class="question-text">26. Which two organic molecules are the main components of the cell membrane?</span>
+                    <div class="options">
+                        <label>a) Carbohydrates and Nucleic acids</label>
+                        <label class="correct">b) Lipids and Proteins</label>
+                        <label>c) Carbohydrates and Proteins</label>
+                        <label>d) Nucleic acids and Lipids</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="27">
+                    <span class="question-text">27. Which of the following molecules would typically require the help of a transport protein to pass through the cell membrane?</span>
+                    <div class="options">
+                        <label>a) Oxygen (<span class="chem-formula">O<sub>2</sub></span>)</label>
+                        <label>b) Water (<span class="chem-formula">H<sub>2</sub>O</span>)</label>
+                        <label class="correct">c) Glucose (a small sugar)</label>
+                        <label>d) Starch (a large carbohydrate)</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="28">
+                    <span class="question-text">28. The basic types of proteins in the cell membrane include receptor proteins, transport proteins, and:</span>
+                    <div class="options">
+                        <label>a) Antibodies</label>
+                        <label>b) Hormones</label>
+                        <label>c) Antigens</label>
+                        <label class="correct">d) Enzymes</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="29">
+                    <span class="question-text">29. The process where an enzyme controls a reaction that builds a larger molecule from smaller ones is called:</span>
+                    <div class="options">
+                        <label class="correct">a) Synthesis</label>
+                        <label>b) Respiration</label>
+                        <label>c) Excretion</label>
+                        <label>d) Regulation</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="30">
+                    <span class="question-text">30. A chemical reaction is carried out most efficiently by an enzyme at a pH of 6. If the pH is changed to 13, what will happen to the reaction rate?</span>
+                    <div class="options">
+                        <label>a) It will increase, as the enzyme works faster in a base.</label>
+                        <label class="correct">b) It will decrease significantly, as the enzyme's shape will change.</label>
+                        <label>c) It will stay the same, as pH does not affect enzymes.</label>
+                        <label>d) The reaction will reverse.</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question-section">
+            <h2 class="section-heading">⚖️ Homeostasis, Transport & Metabolism (Questions 31-50)</h2>
+            <div class="question-list">
+                <div class="question-item" data-question-id="31">
+                    <span class="question-text">31. Homeostasis is defined as:</span>
+                    <div class="options">
+                        <label>a) The process of making one's own food.</label>
+                        <label class="correct">b) A balanced state in an organism.</label>
+                        <label>c) The process of breaking down food for energy.</label>
+                        <label>d) Movement of molecules from high to low concentration.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="32">
+                    <span class="question-text">32. Which concept explains how the body stays balanced by taking action whenever the balance is disturbed (e.g., sweating when too hot)?</span>
+                    <div class="options">
+                        <label>a) Active transport</label>
+                        <label>b) Diffusion</label>
+                        <label class="correct">c) Dynamic equilibrium</label>
+                        <label>d) Photosynthesis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="33">
+                    <span class="question-text">33. Metabolism is the term used to describe:</span>
+                    <div class="options">
+                        <label class="correct">a) All the life processes carried out by an organism.</label>
+                        <label>b) The synthesis of proteins and lipids.</label>
+                        <label>c) The intake of nutrients by an organism.</label>
+                        <label>d) The regulation of body temperature.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="34">
+                    <span class="question-text">34. A failure to maintain homeostasis will result in:</span>
+                    <div class="options">
+                        <label>a) Synthesis or Growth.</label>
+                        <label class="correct">b) Disease or Death.</label>
+                        <label>c) Photosynthesis or Respiration.</label>
+                        <label>d) Autotrophism or Heterotrophism.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="35">
+                    <span class="question-text">35. The movement of molecules from an area of high concentration to an area of low concentration is called:</span>
+                    <div class="options">
+                        <label>a) Active Transport</label>
+                        <label>b) Regulation</label>
+                        <label class="correct">c) Diffusion</label>
+                        <label>d) Synthesis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="36">
+                    <span class="question-text">36. Which type of transport requires no energy and relies on the movement of molecules down their concentration gradient?</span>
+                    <div class="options">
+                        <label class="correct">a) Passive transport (Diffusion)</label>
+                        <label>b) Active transport</label>
+                        <label>c) Excretion</label>
+                        <label>d) Synthesis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="37">
+                    <span class="question-text">37. Active Transport is characterized by the use of energy to move molecules:</span>
+                    <div class="options">
+                        <label>a) From high concentration to low concentration.</label>
+                        <label class="correct">b) From low concentration to high concentration (against the flow of diffusion).</label>
+                        <label>c) Across the cell wall.</label>
+                        <label>d) Only when the cell is at a pH of 7.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="38">
+                    <span class="question-text">38. The specific diffusion of water into or out of a cell is called:</span>
+                    <div class="options">
+                        <label>a) Hydrolysis</label>
+                        <label>b) Active transport</label>
+                        <label class="correct">c) Osmosis</label>
+                        <label>d) Photosynthesis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="39">
+                    <span class="question-text">39. If a cell is placed into salt water and begins to shrivel up, this is because:</span>
+                    <div class="options">
+                        <label>a) The salt is being pumped into the cell by active transport.</label>
+                        <label class="correct">b) Water is diffusing out of the cell by osmosis.</label>
+                        <label>c) The cell is using all its ATP for growth.</label>
+                        <label>d) Photosynthesis has stopped.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="40">
+                    <span class="question-text">40. If a cell swells and may burst because water has diffused into it, this is a result of:</span>
+                    <div class="options">
+                        <label class="correct">a) Being placed in a solution with a higher concentration of water outside the cell.</label>
+                        <label>b) The guard cells closing the stomates.</label>
+                        <label>c) Active transport moving water in against the concentration gradient.</label>
+                        <label>d) Protein synthesis.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="41">
+                    <span class="question-text">41. Which life function includes the coordination and control of other life functions?</span>
+                    <div class="options">
+                        <label>a) Transport</label>
+                        <label>b) Nutrition</label>
+                        <label class="correct">c) Regulation</label>
+                        <label>d) Excretion</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="42">
+                    <span class="question-text">42. An electrical signal carried by the nerves is called a(n):</span>
+                    <div class="options">
+                        <label>a) Hormone</label>
+                        <label>b) Stimulus</label>
+                        <label class="correct">c) Impulse</label>
+                        <label>d) Neurotransmitter</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="43">
+                    <span class="question-text">43. Neurotransmitters are chemicals that:</span>
+                    <div class="options">
+                        <label>a) Form the structure of the cell wall.</label>
+                        <label class="correct">b) Help carry the nerve impulse across a gap.</label>
+                        <label>c) Fight infection.</label>
+                        <label>d) Break down sugars in the mitochondria.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="44">
+                    <span class="question-text">44. Which structure is a nerve cell?</span>
+                    <div class="options">
+                        <label>a) Hormone</label>
+                        <label class="correct">b) Neuron</label>
+                        <label>c) Receptor molecule</label>
+                        <label>d) Antibody</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="45">
+                    <span class="question-text">45. The protein on the cell membrane used to receive signals from the nervous and endocrine system is the:</span>
+                    <div class="options">
+                        <label>a) Antibody</label>
+                        <label>b) Antigen</label>
+                        <label>c) Hormone</label>
+                        <label class="correct">d) Receptor molecule</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="46">
+                    <span class="question-text">46. What is a stimulus?</span>
+                    <div class="options">
+                        <label>a) A chemical used to break down sugar.</label>
+                        <label>b) A balanced state in an organism.</label>
+                        <label class="correct">c) A change in the environment that an organism responds to.</label>
+                        <label>d) A molecule that forms the cell wall.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="47">
+                    <span class="question-text">47. All organisms must carry out basic life functions to maintain homeostasis. Which of the following is NOT listed in the provided text as one of these basic functions?</span>
+                    <div class="options">
+                        <label>a) Transport</label>
+                        <label>b) Nutrition</label>
+                        <label class="correct">c) Reproduction</label>
+                        <label>d) Respiration</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="48">
+                    <span class="question-text">48. When a person sweats because they are too hot, this is an example of an action taken to maintain:</span>
+                    <div class="options">
+                        <label>a) Excretion</label>
+                        <label>b) Synthesis</label>
+                        <label class="correct">c) Dynamic equilibrium</label>
+                        <label>d) Anaerobic respiration</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="49">
+                    <span class="question-text">49. Which life function involves breaking down and utilizing materials to provide energy and building blocks?</span>
+                    <div class="options">
+                        <label>a) Synthesis</label>
+                        <label>b) Regulation</label>
+                        <label class="correct">c) Nutrition</label>
+                        <label>d) Transport</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="50">
+                    <span class="question-text">50. Synthesis is the life function most directly related to:</span>
+                    <div class="options">
+                        <label>a) Releasing energy from food.</label>
+                        <label>b) Coordinating all body activities.</label>
+                        <label class="correct">c) Building larger molecules from smaller ones.</label>
+                        <label>d) Exchanging gases with the environment.</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question-section">
+            <h2 class="section-heading">🌿 Nutrition & Respiration (Questions 51-70)</h2>
+            <div class="question-list">
+                <div class="question-item" data-question-id="51">
+                    <span class="question-text">51. Organisms that can make their own food are called:</span>
+                    <div class="options">
+                        <label>a) Heterotrophs</label>
+                        <label class="correct">b) Autotrophs</label>
+                        <label>c) Respirophages</label>
+                        <label>d) Consumers</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="52">
+                    <span class="question-text">52. Organisms that must eat other organisms for food are called:</span>
+                    <div class="options">
+                        <label>a) Autotrophs</label>
+                        <label>b) Photosynthesizers</label>
+                        <label class="correct">c) Heterotrophs</label>
+                        <label>d) Producers</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="53">
+                    <span class="question-text">53. Photosynthesis is a process carried out by:</span>
+                    <div class="options">
+                        <label>a) Animals and fungi only.</label>
+                        <label class="correct">b) Plants, algae, and blue-green bacteria.</label>
+                        <label>c) All living organisms.</label>
+                        <label>d) Heterotrophs only.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="54">
+                    <span class="question-text">54. The process of photosynthesis converts the radiant energy of the sun into:</span>
+                    <div class="options">
+                        <label>a) ATP molecules.</label>
+                        <label class="correct">b) Chemical energy stored in the bonds of sugar molecules.</label>
+                        <label>c) Heat energy to maintain body temperature.</label>
+                        <label>d) Lactic acid.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="55">
+                    <span class="question-text">55. Where does photosynthesis occur mostly in a plant cell?</span>
+                    <div class="options">
+                        <label>a) Mitochondria</label>
+                        <label>b) Ribosome</label>
+                        <label>c) Nucleus</label>
+                        <label class="correct">d) Chloroplast</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="56">
+                    <span class="question-text">56. Xylem and phloem are plant structures responsible for:</span>
+                    <div class="options">
+                        <label>a) Opening and closing the stomates.</label>
+                        <label class="correct">b) Carrying food and water through the plant.</label>
+                        <label>c) Storing the ATP produced by respiration.</label>
+                        <label>d) Protecting the plant from diseases.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="57">
+                    <span class="question-text">57. Stomates in plant leaves are primarily used for:</span>
+                    <div class="options">
+                        <label>a) Absorbing water from the air.</label>
+                        <label class="correct">b) Exchanging gasses used in photosynthesis.</label>
+                        <label>c) Breaking down complex sugars.</label>
+                        <label>d) Reproduction.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="58">
+                    <span class="question-text">58. What is the primary function of guard cells?</span>
+                    <div class="options">
+                        <label>a) To protect the plant from diseases.</label>
+                        <label>b) To carry water from the roots.</label>
+                        <label class="correct">c) To open and close the stomates to keep the plant from dehydrating.</label>
+                        <label>d) To perform aerobic respiration.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="59">
+                    <span class="question-text">59. What must happen to the food (glucose) produced by photosynthesis to get the energy out of it?</span>
+                    <div class="options">
+                        <label>a) It must be excreted.</label>
+                        <label class="correct">b) It must undergo respiration.</label>
+                        <label>c) It must be synthesized into a larger starch molecule.</label>
+                        <label>d) It must be broken down by enzymes at a high pH.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="60">
+                    <span class="question-text">60. The process that takes energy from sugar molecules and places it into ATP molecules is called:</span>
+                    <div class="options">
+                        <label>a) Photosynthesis</label>
+                        <label class="correct">b) Respiration</label>
+                        <label>c) Synthesis</label>
+                        <label>d) Transport</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="61">
+                    <span class="question-text">61. ATP is known as the:</span>
+                    <div class="options">
+                        <label>a) Primary structural component of the cell.</label>
+                        <label>b) Genetic material of the cell.</label>
+                        <label class="correct">c) Energy source of all living things.</label>
+                        <label>d) Waste product of aerobic respiration.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="62">
+                    <span class="question-text">62. Aerobic respiration is more efficient than anaerobic respiration because it:</span>
+                    <div class="options">
+                        <label>a) Does not require oxygen.</label>
+                        <label class="correct">b) Yields more ATP for a molecule of sugar.</label>
+                        <label>c) Produces lactic acid.</label>
+                        <label>d) Only occurs in plants.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="63">
+                    <span class="question-text">63. Which type of respiration, when used by humans, produces lactic acid that damages muscles?</span>
+                    <div class="options">
+                        <label class="correct">a) Anaerobic respiration (no oxygen)</label>
+                        <label>b) Aerobic respiration (requires oxygen)</label>
+                        <label>c) Photosynthesis</label>
+                        <label>d) Active transport</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="64">
+                    <span class="question-text">64. How are Photosynthesis and Aerobic Respiration related in terms of chemistry?</span>
+                    <div class="options">
+                        <label>a) They are completely independent reactions.</label>
+                        <label class="correct">b) They are opposite reactions.</label>
+                        <label>c) They both produce sugar and oxygen.</label>
+                        <label>d) They both require ATP.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="65">
+                    <span class="question-text">65. Which statement is a common mistake about respiration?</span>
+                    <div class="options">
+                        <label>a) All organisms use respiration to get their energy.</label>
+                        <label>b) Photosynthesis is used to store energy in food.</label>
+                        <label class="correct">c) Breathing is the same as respiration.</label>
+                        <label>d) Aerobic respiration requires oxygen.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="66">
+                    <span class="question-text">66. What is the correct relationship between breathing and respiration?</span>
+                    <div class="options">
+                        <label>a) Breathing produces ATP directly.</label>
+                        <label>b) Breathing is the same as respiration.</label>
+                        <label class="correct">c) Breathing is used to get oxygen, which is then used for chemical respiration to obtain energy.</label>
+                        <label>d) Respiration exchanges the gasses needed for breathing.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="67">
+                    <span class="question-text">67. Why do anaerobic organisms not need oxygen?</span>
+                    <div class="options">
+                        <label>a) They are heterotrophs and get their energy directly from food.</label>
+                        <label class="correct">b) They get their energy from a type of respiration that does not require oxygen.</label>
+                        <label>c) They are too small to breathe.</label>
+                        <label>d) They do not need ATP.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="68">
+                    <span class="question-text">68. The processes of photosynthesis and aerobic respiration are essential in cycling which materials through the environment?</span>
+                    <div class="options">
+                        <label>a) Simple sugars and amino acids</label>
+                        <label>b) ATP and ADP</label>
+                        <label class="correct">c) Oxygen, Carbon, Hydrogen, and Water</label>
+                        <label>d) Proteins and Enzymes</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="69">
+                    <span class="question-text">69. Which organelle is responsible for releasing the most ATP energy in a cell?</span>
+                    <div class="options">
+                        <label>a) Chloroplast</label>
+                        <label>b) Ribosome</label>
+                        <label>c) Nucleus</label>
+                        <label class="correct">d) Mitochondria</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="70">
+                    <span class="question-text">70. The primary role of O<sub>2</sub> in aerobic respiration is to help:</span>
+                    <div class="options">
+                        <label>a) Transport water into the cell.</label>
+                        <label class="correct">b) Obtain energy from chemical respiration.</label>
+                        <label>c) Synthesize protein.</label>
+                        <label>d) Regulate the pH of the cytoplasm.</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question-section">
+            <h2 class="section-heading">🧬 Cell Structure & Theory (Questions 71-100)</h2>
+            <div class="question-list">
+                <div class="question-item" data-question-id="71">
+                    <span class="question-text">71. What is the basic unit of life?</span>
+                    <div class="options">
+                        <label>a) The organ</label>
+                        <label class="correct">b) The cell</label>
+                        <label>c) The organelle</label>
+                        <label>d) The atom</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="72">
+                    <span class="question-text">72. According to the Cell Theory, all cells come from:</span>
+                    <div class="options">
+                        <label>a) Organic compounds.</label>
+                        <label>b) Water and ATP.</label>
+                        <label class="correct">c) Other cells.</label>
+                        <label>d) The nucleus.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="73">
+                    <span class="question-text">73. The Cell Theory states that all living things are made of:</span>
+                    <div class="options">
+                        <label>a) At least three organelles.</label>
+                        <label>b) CHON elements.</label>
+                        <label class="correct">c) 1 or more cells.</label>
+                        <label>d) Plant cells only.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="74">
+                    <span class="question-text">74. What is the function of the ribosome?</span>
+                    <div class="options">
+                        <label>a) Carrying out photosynthesis.</label>
+                        <label>b) Storing water and waste.</label>
+                        <label class="correct">c) Synthesizing protein.</label>
+                        <label>d) Releasing ATP energy.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="75">
+                    <span class="question-text">75. The nucleus of a cell is primarily responsible for:</span>
+                    <div class="options">
+                        <label>a) Controlling movement into and out of the cell.</label>
+                        <label class="correct">b) Storing genetic information and regulating cell activities.</label>
+                        <label>c) Producing glucose.</label>
+                        <label>d) Exchanging gasses.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="76">
+                    <span class="question-text">76. The fluid-filled region between the cell membrane and the nucleus, where many chemical reactions take place, is the:</span>
+                    <div class="options">
+                        <label>a) Vacuole</label>
+                        <label>b) Chloroplast</label>
+                        <label class="correct">c) Cytoplasm</label>
+                        <label>d) Cell wall</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="77">
+                    <span class="question-text">77. The structure that surrounds the cell, made of lipids and proteins, and shows selective permeability is the:</span>
+                    <div class="options">
+                        <label>a) Cell wall</label>
+                        <label>b) Cytoplasm</label>
+                        <label>c) Nucleus</label>
+                        <label class="correct">d) Cell membrane</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="78">
+                    <span class="question-text">78. Which statement about the cell membrane is true?</span>
+                    <div class="options">
+                        <label>a) It is mostly for protection.</label>
+                        <label>b) It allows all molecules to pass freely through it.</label>
+                        <label class="correct">c) It controls movement into and out of the cell.</label>
+                        <label>d) It is only found in animal cells.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="79">
+                    <span class="question-text">79. What is a key difference between a plant cell and an animal cell?</span>
+                    <div class="options">
+                        <label>a) Animal cells have a cell membrane, plant cells do not.</label>
+                        <label class="correct">b) Plant cells have chloroplasts, animal cells do not.</label>
+                        <label>c) Plant cells have a nucleus, animal cells do not.</label>
+                        <label>d) Animal cells have many small vacuoles, plant cells have no vacuoles.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="80">
+                    <span class="question-text">80. Which organelle is present in plant cells for photosynthesis but is absent in animal cells?</span>
+                    <div class="options">
+                        <label>a) Mitochondria</label>
+                        <label>b) Cell wall</label>
+                        <label class="correct">c) Chloroplast</label>
+                        <label>d) Ribosome</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="81">
+                    <span class="question-text">81. The rigid structure found outside the cell membrane in plant cells (and some bacteria/fungi) that is mostly for protection is the:</span>
+                    <div class="options">
+                        <label>a) Nucleus</label>
+                        <label>b) Vacuole</label>
+                        <label class="correct">c) Cell wall</label>
+                        <label>d) Cytoplasm</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="82">
+                    <span class="question-text">82. Which of the following is found in animal cells but not in plant cells?</span>
+                    <div class="options">
+                        <label>a) Cell membrane</label>
+                        <label>b) Mitochondria</label>
+                        <label class="correct">c) Centrioles</label>
+                        <label>d) Cytoplasm</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="83">
+                    <span class="question-text">83. Compared to animal cells, plant cells usually have:</span>
+                    <div class="options">
+                        <label>a) Many small vacuoles.</label>
+                        <label class="correct">b) Fewer, larger vacuoles.</label>
+                        <label>c) No vacuoles.</label>
+                        <label>d) Only one type of vacuole.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="84">
+                    <span class="question-text">84. Small molecules like O<sub>2</sub>, H<sub>2</sub>O, and CO<sub>2</sub> can pass through the cell membrane freely by the process of:</span>
+                    <div class="options">
+                        <label>a) Active transport</label>
+                        <label class="correct">b) Diffusion</label>
+                        <label>c) Synthesis</label>
+                        <label>d) Osmosis (Only applies to H<sub>2</sub>O)</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="85">
+                    <span class="question-text">85. Why do large molecules like proteins and starches generally not pass freely through the cell membrane?</span>
+                    <div class="options">
+                        <label>a) They are repelled by the water inside the cell.</label>
+                        <label>b) They are too small to interact with the membrane lipids.</label>
+                        <label class="correct">c) The cell membrane shows selective permeability and transport proteins are required.</label>
+                        <label>d) They are inorganic molecules.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="86">
+                    <span class="question-text">86. If a cell uses energy (ATP) to move a molecule across its membrane, this is specifically called:</span>
+                    <div class="options">
+                        <label>a) Diffusion</label>
+                        <label>b) Passive transport</label>
+                        <label class="correct">c) Active transport</label>
+                        <label>d) Osmosis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="87">
+                    <span class="question-text">87. Which of the following organelles is responsible for storing water, nutrients, and wastes, and is typically large and singular in mature plant cells?</span>
+                    <div class="options">
+                        <label>a) Nucleus</label>
+                        <label>b) Chloroplast</label>
+                        <label class="correct">c) Vacuole</label>
+                        <label>d) Ribosome</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="88">
+                    <span class="question-text">88. The basic function of the cell membrane is to:</span>
+                    <div class="options">
+                        <label>a) Provide support and protection.</label>
+                        <label class="correct">b) Control what enters and leaves the cell.</label>
+                        <label>c) Carry out photosynthesis.</label>
+                        <label>d) Store genetic material.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="89">
+                    <span class="question-text">89. Antigens are proteins on the cell surface that primarily function in:</span>
+                    <div class="options">
+                        <label>a) Receiving chemical signals.</label>
+                        <label>b) Moving molecules across the membrane.</label>
+                        <label class="correct">c) Cell recognition (e.g., identifying self vs. non-self).</label>
+                        <label>d) Releasing ATP.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="90">
+                    <span class="question-text">90. Which of the following is an example of a cell carrying out a basic life function?</span>
+                    <div class="options">
+                        <label>a) A plant cell using its chloroplast for photosynthesis (Nutrition).</label>
+                        <label>b) A nucleus regulating all cell activities (Regulation).</label>
+                        <label>c) A cell membrane controlling the movement of substances (Transport).</label>
+                        <label class="correct">d) All of the above.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="91">
+                    <span class="question-text">91. The coordination and control of an organism's life functions is primarily achieved through which two major systems, utilizing impulses and hormones?</span>
+                    <div class="options">
+                        <label>a) Digestive and Excretory systems.</label>
+                        <label>b) Photosynthesis and Respiration systems.</label>
+                        <label class="correct">c) Nervous and Endocrine systems.</label>
+                        <label>d) Transport and Synthesis systems.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="92">
+                    <span class="question-text">92. Which statement correctly describes the nature of all cells?</span>
+                    <div class="options">
+                        <label>a) They all have cell walls.</label>
+                        <label>b) They all have chloroplasts.</label>
+                        <label>c) They all come from non-living matter.</label>
+                        <label class="correct">d) They all have a cell membrane.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="93">
+                    <span class="question-text">93. The reason why <span class="chem-formula">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></span> is an organic molecule while <span class="chem-formula">H<sub>2</sub>O</span> is not is because <span class="chem-formula">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub></span> contains:</span>
+                    <div class="options">
+                        <label>a) Oxygen and Nitrogen.</label>
+                        <label>b) Carbon only.</label>
+                        <label class="correct">c) Carbon AND Hydrogen.</label>
+                        <label>d) More than six atoms.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="94">
+                    <span class="question-text">94. What is a consequence of a cell being placed in an extremely low-salt (high-water concentration) solution?</span>
+                    <div class="options">
+                        <label>a) It will shrivel due to water loss.</label>
+                        <label class="correct">b) It will swell and possibly burst due to water gain.</label>
+                        <label>c) ATP production will stop.</label>
+                        <label>d) It will switch to anaerobic respiration.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="95">
+                    <span class="question-text">95. In the Lock and Key model, the key represents the:</span>
+                    <div class="options">
+                        <label>a) Enzyme</label>
+                        <label class="correct">b) Substrate (the molecule the enzyme works on)</label>
+                        <label>c) Product</label>
+                        <label>d) ATP molecule</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="96">
+                    <span class="question-text">96. Which life function describes the process of eliminating metabolic wastes from the organism?</span>
+                    <div class="options">
+                        <label>a) Transport</label>
+                        <label>b) Nutrition</label>
+                        <label class="correct">c) Excretion</label>
+                        <label>d) Synthesis</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="97">
+                    <span class="question-text">97. How does a hormone signal reach a specific target cell?</span>
+                    <div class="options">
+                        <label>a) It diffuses randomly across all cell membranes.</label>
+                        <label>b) It is carried only by xylem and phloem.</label>
+                        <label class="correct">c) Its shape allows it to fit into the correctly shaped receptor molecules on the target cell.</label>
+                        <label>d) It is converted into a nerve impulse.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="98">
+                    <span class="question-text">98. The fact that the cell carries out all of an organism's life functions is part of the:</span>
+                    <div class="options">
+                        <label>a) Dynamic Equilibrium model.</label>
+                        <label>b) Lock and Key model.</label>
+                        <label class="correct">c) Cell Theory.</label>
+                        <label>d) Homeostasis definition.</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="99">
+                    <span class="question-text">99. When a complex sugar is broken down by an enzyme into two simple sugars, the overall concentration of simple sugars in the area will:</span>
+                    <div class="options">
+                        <label>a) Decrease.</label>
+                        <label>b) Stay the same.</label>
+                        <label class="correct">c) Increase.</label>
+                        <label>d) Become neutral (pH=7).</label>
+                    </div>
+                </div>
+                <div class="question-item" data-question-id="100">
+                    <span class="question-text">100. Viruses are considered an exception to which fundamental concept?</span>
+                    <div class="options">
+                        <label>a) CHON being common elements.</label>
+                        <label>b) All cells having a cell membrane.</label>
+                        <label>c) ATP being the energy source of all living things.</label>
+                        <label class="correct">d) All living things being made of cells.</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const synth = window.speechSynthesis;
+        const voiceSelect = document.getElementById('voiceSelect');
+        const playButton = document.getElementById('playButton');
+        const questionsContainer = document.getElementById('questionsContainer');
+        let voices = [];
+        let isSpeaking = false;
+        let speechQueue = [];
+
+        function populateVoiceList() {
+            voices = synth.getVoices().filter(voice => voice.lang.startsWith('en'));
+            voiceSelect.innerHTML = '';
+            voices.forEach(voice => {
+                const option = document.createElement('option');
+                option.textContent = `${voice.name} (${voice.lang})`;
+                option.setAttribute('data-name', voice.name);
+                voiceSelect.appendChild(option);
+            });
+        }
+
+        // Must run after voices are loaded
+        if (synth.onvoiceschanged !== undefined) {
+            synth.onvoiceschanged = populateVoiceList;
+        } else {
+             populateVoiceList(); // Fallback for browsers that fire immediately
+        }
+
+        // Function to clean up question text for better reading
+        function cleanText(text) {
+            // Remove the correct answer highlight class for reading
+            text = text.replace(/<label class="correct">/g, '<label>'); 
+
+            return text
+                .replace(/C6H12O6/g, "C six H twelve O six")
+                .replace(/H2O/g, "H two O")
+                .replace(/CH4/g, "C H four")
+                .replace(/C12H22O11/g, "C twelve H twenty-two O eleven")
+                .replace(/O2/g, "O two")
+                .replace(/CO2/g, "C O two")
+                .replace(/pH/g, "P H")
+                .replace(/ATP/g, "A T P")
+                .replace(/ADP/g, "A D P")
+                .replace(/CHON/g, "C H O N")
+                .replace(/xylem/g, "zyl lem")
+                .replace(/phloem/g, "flow em");
+        }
+
+        function getFullText() {
+            const allItems = questionsContainer.querySelectorAll('.question-item');
+            const fullText = [];
+            allItems.forEach(item => {
+                let text = item.querySelector('.question-text').textContent.trim();
+                text += ". Options are: ";
+                item.querySelectorAll('.options label').forEach(label => {
+                    text += label.textContent.trim() + ". ";
+                });
+                fullText.push(cleanText(text));
+            });
+            return fullText;
+        }
+
+        function speakNextInQueue() {
+            if (speechQueue.length > 0 && !synth.speaking) {
+                const text = speechQueue.shift();
+                const utterance = new SpeechSynthesisUtterance(text);
+                const selectedVoiceName = voiceSelect.selectedOptions[0].getAttribute('data-name');
+                const selectedVoice = voices.find(voice => voice.name === selectedVoiceName);
+                
+                if (selectedVoice) {
+                    utterance.voice = selectedVoice;
+                }
+
+                utterance.onend = () => {
+                    if (speechQueue.length > 0) {
+                        speakNextInQueue();
+                    } else {
+                        isSpeaking = false;
+                        playButton.textContent = "Play All Questions";
+                    }
+                };
+                
+                synth.speak(utterance);
+            } else if (speechQueue.length === 0 && isSpeaking) {
+                 isSpeaking = false;
+                 playButton.textContent = "Play All Questions";
+            }
+        }
+
+        playButton.addEventListener('click', () => {
+            if (synth.speaking) {
+                synth.cancel();
+                isSpeaking = false;
+                playButton.textContent = "Play All Questions";
+                speechQueue = [];
+                return;
+            }
+
+            if (!isSpeaking) {
+                speechQueue = getFullText();
+                isSpeaking = true;
+                playButton.textContent = "Stop Playback";
+                speakNextInQueue();
+            }
+        });
+        
+        // Ensure voices are available even if the first load was missed
+        if (voices.length === 0) {
+            populateVoiceList();
+        }
+
+        // Handle window unload to stop speaking
+        window.onbeforeunload = function() {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+        };
+
+    </script>
+</body>
+</html>
